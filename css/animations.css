@@ -1,0 +1,597 @@
+/* ================================================================
+   BazaarBD — animations.css
+   All Keyframes, Transitions & Animation Utilities
+   ================================================================ */
+
+/* ─── KEYFRAMES ─── */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.88);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+@keyframes floatRotate {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+
+    33% {
+        transform: translateY(-10px) rotate(2deg);
+    }
+
+    66% {
+        transform: translateY(-5px) rotate(-1deg);
+    }
+
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+}
+
+@keyframes tickerScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.65;
+    }
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.06);
+    }
+
+    80% {
+        transform: scale(0.97);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes ripple {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+@keyframes cartPop {
+    0% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.35);
+    }
+
+    60% {
+        transform: scale(0.92);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.3);
+    }
+
+    28% {
+        transform: scale(1);
+    }
+
+    42% {
+        transform: scale(1.2);
+    }
+
+    70% {
+        transform: scale(1);
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes navSlideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes badgeBounce {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.4);
+    }
+
+    50% {
+        transform: scale(0.9);
+    }
+
+    75% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes progressFill {
+    from {
+        width: 0%;
+    }
+
+    to {
+        width: var(--target-width, 80%);
+    }
+}
+
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes drawLine {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes typewriter {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blobPulse1 {
+
+    0%,
+    100% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    33% {
+        transform: scale(1.08) translate(5%, -3%);
+    }
+
+    66% {
+        transform: scale(0.95) translate(-3%, 5%);
+    }
+}
+
+@keyframes blobPulse2 {
+
+    0%,
+    100% {
+        transform: scale(1) translate(0, 0);
+    }
+
+    33% {
+        transform: scale(1.12) translate(-4%, 6%);
+    }
+
+    66% {
+        transform: scale(0.92) translate(6%, -4%);
+    }
+}
+
+@keyframes offerGlow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 214, 10, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 20px 6px rgba(255, 214, 10, 0.25);
+    }
+}
+
+/* ─── HERO ANIMATIONS ─── */
+.hero__left .hero__eyebrow {
+    animation: fadeDown 0.6s ease both;
+    animation-delay: 0.1s;
+}
+
+.hero__left .hero__title {
+    animation: slideInLeft 0.7s ease both;
+    animation-delay: 0.25s;
+}
+
+.hero__left .hero__sub {
+    animation: fadeUp 0.6s ease both;
+    animation-delay: 0.4s;
+}
+
+.hero__left .hero__actions {
+    animation: fadeUp 0.6s ease both;
+    animation-delay: 0.55s;
+}
+
+.hero__left .hero__stats {
+    animation: fadeUp 0.6s ease both;
+    animation-delay: 0.7s;
+}
+
+.hero__prod-card:nth-child(1) {
+    animation: scaleIn 0.55s ease both;
+    animation-delay: 0.4s;
+}
+
+.hero__prod-card:nth-child(2) {
+    animation: scaleIn 0.55s ease both;
+    animation-delay: 0.55s;
+}
+
+.hero__prod-card:nth-child(3) {
+    animation: scaleIn 0.55s ease both;
+    animation-delay: 0.65s;
+}
+
+.hero__prod-card:nth-child(4) {
+    animation: scaleIn 0.55s ease both;
+    animation-delay: 0.75s;
+}
+
+.hero__blob--1 {
+    animation: blobPulse1 8s ease-in-out infinite;
+}
+
+.hero__blob--2 {
+    animation: blobPulse2 10s ease-in-out infinite;
+}
+
+.hero__blob--3 {
+    animation: blobPulse1 12s ease-in-out infinite reverse;
+}
+
+/* ─── FLOATING ELEMENTS ─── */
+.offer-big-emoji {
+    animation: floatRotate 4s ease-in-out infinite;
+}
+
+/* ─── TICKER ─── */
+.brands-ticker__track {
+    animation: tickerScroll 22s linear infinite;
+}
+
+.brands-ticker:hover .brands-ticker__track {
+    animation-play-state: paused;
+}
+
+/* ─── BADGE BLINK ─── */
+.offer-banner__eyebrow {
+    animation: blink 2.2s ease-in-out infinite;
+}
+
+/* ─── OFFER GLOW ─── */
+.offer-discount-badge {
+    animation: offerGlow 2.5s ease-in-out infinite;
+}
+
+/* ─── SCROLL REVEAL (JS-triggered) ─── */
+.reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-32px);
+    transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.reveal-left.revealed {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.92);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal-scale.revealed {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Stagger delays for grids */
+.reveal-stagger:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+.reveal-stagger:nth-child(2) {
+    transition-delay: 0.12s;
+}
+
+.reveal-stagger:nth-child(3) {
+    transition-delay: 0.19s;
+}
+
+.reveal-stagger:nth-child(4) {
+    transition-delay: 0.26s;
+}
+
+.reveal-stagger:nth-child(5) {
+    transition-delay: 0.33s;
+}
+
+.reveal-stagger:nth-child(6) {
+    transition-delay: 0.40s;
+}
+
+.reveal-stagger:nth-child(7) {
+    transition-delay: 0.47s;
+}
+
+.reveal-stagger:nth-child(8) {
+    transition-delay: 0.54s;
+}
+
+/* ─── MICRO-INTERACTIONS ─── */
+
+/* Cart button added state */
+.add-to-cart.pop {
+    animation: cartPop 0.4s ease;
+}
+
+/* Wishlist heart */
+.prod-card__wishlist.liked {
+    animation: heartBeat 0.6s ease;
+}
+
+/* Badge update */
+.badge.updated {
+    animation: badgeBounce 0.45s ease;
+}
+
+/* Shimmer loading skeleton */
+.skeleton {
+    background: linear-gradient(90deg, var(--gray-100) 25%, var(--gray-200) 50%, var(--gray-100) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: var(--radius-md);
+}
+
+/* ─── PAGE LOAD — NAV ─── */
+.navbar {
+    animation: navSlideDown 0.5s ease both;
+}
+
+/* ─── COUNTDOWN FLIP ─── */
+.time-unit.flip .time-unit__num {
+    animation: countUp 0.25s ease;
+}
+
+/* ─── HOVER SHIMMER on CTA ─── */
+.btn-primary {
+    background-size: 200% auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.18) 50%, transparent 70%);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+}
+
+.btn-primary:hover::after {
+    transform: translateX(100%);
+}
+
+/* ─── NEWSLETTER GRADIENT SHIFT ─── */
+.newsletter__inner {
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+}
+
+/* ─── PROMO BAR ─── */
+.promo-bar {
+    animation: fadeDown 0.5s ease both;
+}
+
+/* ─── TRUST BAR ─── */
+.trust-item {
+    animation: fadeUp 0.5s ease both;
+}
+
+.trust-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.trust-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.trust-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.trust-item:nth-child(4) {
+    animation-delay: 0.4s;
+}

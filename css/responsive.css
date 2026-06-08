@@ -1,0 +1,583 @@
+/* ================================================================
+   BazaarBD — responsive.css
+   Mobile-First Responsive Styles
+   Breakpoints:
+     xl  : max-width 1200px
+     lg  : max-width 1024px
+     md  : max-width 768px
+     sm  : max-width 576px
+     xs  : max-width 420px
+   ================================================================ */
+
+/* ─── XL: Large laptops ─── */
+@media (max-width: 1200px) {
+
+    .categories__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .footer__grid {
+        grid-template-columns: 1.8fr 1fr 1fr;
+        gap: 36px;
+    }
+
+    .footer__brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer__brand p {
+        max-width: 100%;
+    }
+}
+
+/* ─── LG: Tablets landscape ─── */
+@media (max-width: 1024px) {
+
+    /* Hero */
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero__left {
+        padding: 72px 6%;
+        min-height: 520px;
+    }
+
+    .hero__right {
+        padding: 52px 5%;
+        min-height: 380px;
+    }
+
+    .hero__cards-grid {
+        max-width: 340px;
+    }
+
+    /* Trust bar */
+    .trust-bar__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0;
+    }
+
+    .trust-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .trust-item:nth-child(3) {
+        border-top: 1px solid var(--gray-200);
+    }
+
+    .trust-item:nth-child(4) {
+        border-top: 1px solid var(--gray-200);
+        border-right: none;
+    }
+
+    /* Products grid */
+    .products__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Testimonials */
+    .testimonials__grid {
+        gap: 18px;
+    }
+
+    /* Offer banner */
+    .offer-banner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .offer-banner__visual {
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .footer__brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ─── MD: Tablets & large phones ─── */
+@media (max-width: 768px) {
+
+    /* ── NAV ── */
+    .nav__links {
+        display: none;
+    }
+
+    .nav__hamburger {
+        display: flex;
+    }
+
+    .navbar__inner {
+        height: 64px;
+    }
+
+    /* Mobile menu open state */
+    .nav__links.mobile-open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 64px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px 5% 28px;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+        gap: 4px;
+        z-index: 999;
+        animation: fadeDown 0.25s ease both;
+    }
+
+    .nav__links.mobile-open a {
+        padding: 12px 16px;
+        font-size: 1rem;
+        border-radius: var(--radius-md);
+    }
+
+    /* Hamburger X */
+    .nav__hamburger.open span:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .nav__hamburger.open span:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+
+    .nav__hamburger.open span:nth-child(3) {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    /* ── PROMO BAR ── */
+    .promo-bar {
+        font-size: 0.76rem;
+    }
+
+    /* ── HERO ── */
+    .hero__left {
+        padding: 60px 5%;
+    }
+
+    .hero__title {
+        font-size: clamp(2.4rem, 8vw, 3.2rem);
+    }
+
+    .hero__sub {
+        font-size: 0.98rem;
+        max-width: 100%;
+    }
+
+    .hero__stats {
+        gap: 24px;
+    }
+
+    .stat__num {
+        font-size: 1.6rem;
+    }
+
+    .hero__right {
+        padding: 40px 5% 52px;
+    }
+
+    .hero__cards-grid {
+        max-width: 300px;
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .trust-item {
+        border: none;
+        padding: 16px;
+        background: var(--gray-100);
+        border-radius: var(--radius-md);
+    }
+
+    /* ── CATEGORIES ── */
+    .categories {
+        padding: 64px 5%;
+    }
+
+    .categories__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+    }
+
+    .cat-card {
+        padding: 20px 8px 18px;
+    }
+
+    .cat-card__icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.7rem;
+    }
+
+    .cat-card__name {
+        font-size: 0.8rem;
+    }
+
+    /* ── OFFER BANNER ── */
+    .offer-section {
+        padding: 0 4% 72px;
+    }
+
+    .offer-banner {
+        padding: 48px 6%;
+        border-radius: var(--radius-lg);
+    }
+
+    .offer-banner__title {
+        font-size: clamp(1.8rem, 6vw, 2.6rem);
+    }
+
+    .offer-big-emoji {
+        font-size: 5rem;
+    }
+
+    .countdown {
+        justify-content: center;
+    }
+
+    /* ── PRODUCTS ── */
+    .products {
+        padding: 0 4% 72px;
+    }
+
+    .products__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .products__header {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* ── BRANDS ── */
+    .brands-ticker__label {
+        display: none;
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials {
+        padding: 64px 4%;
+    }
+
+    .testimonials__grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    /* ── NEWSLETTER ── */
+    .newsletter {
+        padding: 0 4% 72px;
+    }
+
+    .newsletter__inner {
+        padding: 52px 6%;
+        border-radius: var(--radius-lg);
+    }
+
+    .nl-form {
+        flex-direction: column;
+    }
+
+    .nl-form input,
+    .nl-form button {
+        width: 100%;
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+        padding: 56px 5% 28px;
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+    }
+
+    .footer__brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    /* ── BACK TO TOP ── */
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 42px;
+        height: 42px;
+    }
+
+    /* ── SECTION TITLES ── */
+    .section-title {
+        font-size: clamp(1.7rem, 5vw, 2.2rem);
+    }
+}
+
+/* ─── SM: Small phones ─── */
+@media (max-width: 576px) {
+
+    /* Hero */
+    .hero__left {
+        padding: 48px 5%;
+    }
+
+    .hero__title {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+        letter-spacing: -0.5px;
+    }
+
+    .hero__actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero__actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero__stats {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero__right {
+        padding: 32px 5% 44px;
+    }
+
+    .hero__cards-grid {
+        max-width: 260px;
+    }
+
+    /* Categories */
+    .categories__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cat-card__count {
+        display: none;
+    }
+
+    /* Products */
+    .products__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .prod-card__name {
+        font-size: 0.82rem;
+    }
+
+    .prod-card__price .current {
+        font-size: 0.97rem;
+    }
+
+    .prod-card__body {
+        padding: 12px 12px 14px;
+    }
+
+    /* Trust bar */
+    .trust-bar__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trust-item {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    /* Offer banner */
+    .offer-banner {
+        padding: 40px 5%;
+    }
+
+    .countdown {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .time-unit {
+        min-width: 54px;
+        padding: 10px 12px;
+    }
+
+    .time-unit__num {
+        font-size: 1.6rem;
+    }
+
+    .offer-big-emoji {
+        font-size: 4rem;
+    }
+
+    /* Footer */
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer__brand {
+        grid-column: auto;
+    }
+
+    /* Nav */
+    .nav__actions .nav__icon-btn:nth-child(1) {
+        display: none;
+    }
+
+    /* hide search on very small */
+
+    /* Section padding */
+    .section-pad {
+        padding: 56px 5%;
+    }
+}
+
+/* ─── XS: Very small phones ─── */
+@media (max-width: 420px) {
+
+    .logo {
+        font-size: 1.45rem;
+    }
+
+    .hero__title {
+        font-size: clamp(1.8rem, 10vw, 2.4rem);
+    }
+
+    .hero__sub {
+        font-size: 0.9rem;
+    }
+
+    .hero__cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 180px;
+        gap: 12px;
+    }
+
+    .hero__prod-card:nth-child(2),
+    .hero__prod-card:nth-child(3) {
+        margin-top: 0;
+    }
+
+    .products__grid {
+        gap: 10px;
+    }
+
+    .prod-card__img {
+        font-size: 3.2rem;
+    }
+
+    .newsletter__inner {
+        padding: 40px 5%;
+    }
+
+    .newsletter h2 {
+        font-size: 1.6rem;
+    }
+
+    .countdown .countdown-sep {
+        display: none;
+    }
+
+    .offer-banner__title {
+        font-size: 1.7rem;
+    }
+}
+
+/* ─── TOUCH DEVICE ADJUSTMENTS ─── */
+@media (hover: none) {
+
+    /* Remove hover transforms on touch to avoid sticky states */
+    .prod-card:hover {
+        transform: none;
+        box-shadow: var(--shadow-sm);
+    }
+
+    .cat-card:hover {
+        transform: none;
+    }
+
+    .hero__prod-card:hover {
+        transform: none;
+    }
+
+    .test-card:hover {
+        transform: none;
+    }
+
+    /* Larger tap targets */
+    .add-to-cart {
+        width: 44px;
+        height: 44px;
+    }
+
+    .prod-card__wishlist {
+        width: 42px;
+        height: 42px;
+    }
+
+    .nav__icon-btn {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+/* ─── PRINT ─── */
+@media print {
+
+    .navbar,
+    .promo-bar,
+    .brands-ticker,
+    .newsletter,
+    .back-to-top,
+    .footer__socials {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ─── REDUCED MOTION ─── */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .brands-ticker__track {
+        animation: none;
+    }
+}

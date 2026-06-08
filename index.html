@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="BazaarBD — বাংলাদেশের সবচেয়ে কালারফুল অনলাইন শপিং প্ল্যাটফর্ম। হাজারো পণ্য, সেরা দাম, দ্রুত ডেলিভারি।" />
+    <meta name="theme-color" content="#0D1B2A" />
+
+    <title>BazaarBD — আপনার স্বপ্নের শপ</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Hind+Siliguri:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+    <!-- ════════════════════════════════════
+       PROMO BAR
+  ════════════════════════════════════ -->
+    <div class="promo-bar" role="banner" aria-label="প্রমোশনাল অফার">
+        <span>🎉 আজই অর্ডার করুন, পান <strong>ফ্রি ডেলিভারি</strong> সারা বাংলাদেশে!</span>
+        <button class="promo-close" aria-label="বন্ধ করুন">✕</button>
+    </div>
+
+    <!-- ════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════ -->
+    <header>
+        <nav class="navbar" role="navigation" aria-label="প্রধান নেভিগেশন">
+            <div class="navbar__inner">
+
+                <!-- Logo -->
+                <a href="#" class="logo" aria-label="BazaarBD হোম">
+                    Bazaar<span class="logo__accent">BD</span>
+                </a>
+
+                <!-- Nav Links -->
+                <ul class="nav__links" id="nav-menu">
+                    <li><a href="#hero" class="active">হোম <span class="nav-dot"></span></a></li>
+                    <li><a href="#categories">ক্যাটাগরি <span class="nav-dot"></span></a></li>
+                    <li><a href="#offer">অফার <span class="nav-dot"></span></a></li>
+                    <li><a href="#products">নতুন পণ্য <span class="nav-dot"></span></a></li>
+                    <li><a href="#footer">যোগাযোগ <span class="nav-dot"></span></a></li>
+                </ul>
+
+                <!-- Actions -->
+                <div class="nav__actions">
+                    <button class="nav__icon-btn" data-type="search" aria-label="সার্চ করুন">
+                        🔍
+                    </button>
+                    <button class="nav__icon-btn" data-type="wishlist" aria-label="উইশলিস্ট">
+                        ❤️
+                        <span class="badge" aria-label="৩টি আইটেম">3</span>
+                    </button>
+                    <button class="nav__icon-btn" data-type="cart" aria-label="কার্ট">
+                        🛒
+                        <span class="badge" aria-label="৫টি আইটেম">5</span>
+                    </button>
+
+                    <!-- Hamburger -->
+                    <button class="nav__hamburger" id="hamburger-btn" aria-expanded="false" aria-controls="nav-menu"
+                        aria-label="মেনু">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ════════════════════════════════════
+         HERO
+    ════════════════════════════════════ -->
+        <section class="hero" id="hero" aria-label="হিরো সেকশন">
+
+            <!-- Left: Text content -->
+            <div class="hero__left">
+                <!-- Decorative blobs -->
+                <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+                <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+                <div class="hero__blob hero__blob--3" aria-hidden="true"></div>
+
+                <div class="hero__content">
+                    <span class="hero__eyebrow" aria-label="অফার">🔥 গ্রীষ্মকালীন সেল চলছে</span>
+
+                    <h1 class="hero__title">
+                        স্বপ্নের<br>
+                        শপিং এখন<br>
+                        <span class="accent">আপনার হাতে</span>
+                    </h1>
+
+                    <p class="hero__sub">
+                        হাজারো পণ্য, সেরা দাম, দ্রুত ডেলিভারি — বাংলাদেশের সবচেয়ে কালারফুল শপিং অভিজ্ঞতা উপভোগ করুন।
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="#products" class="btn btn-primary">এখনই কিনুন →</a>
+                        <a href="#offer" class="btn btn-outline-light">অফার দেখুন</a>
+                    </div>
+
+                    <div class="hero__stats" aria-label="পরিসংখ্যান">
+                        <div class="stat-item">
+                            <div class="stat__num">50K+</div>
+                            <div class="stat__label">সন্তুষ্ট গ্রাহক</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat__num">10K+</div>
+                            <div class="stat__label">পণ্য সমূহ</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat__num">৪.৯★</div>
+                            <div class="stat__label">গড় রেটিং</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Product cards -->
+            <div class="hero__right" aria-hidden="true">
+                <div class="hero__right-pattern"></div>
+                <div class="hero__cards-grid">
+
+                    <article class="hero__prod-card">
+                        <div class="hero__card-img hc1">👗</div>
+                        <div class="hero__card-body">
+                            <div class="hero__card-name">সুন্দর ড্রেস</div>
+                            <div class="hero__card-price">৳ ১,২৯৯</div>
+                        </div>
+                    </article>
+
+                    <article class="hero__prod-card">
+                        <div class="hero__card-img hc2">⌚</div>
+                        <div class="hero__card-body">
+                            <div class="hero__card-name">স্মার্টওয়াচ</div>
+                            <div class="hero__card-price">৳ ৩,৯৯৯</div>
+                        </div>
+                    </article>
+
+                    <article class="hero__prod-card">
+                        <div class="hero__card-img hc3">👟</div>
+                        <div class="hero__card-body">
+                            <div class="hero__card-name">স্নিকার্স</div>
+                            <div class="hero__card-price">৳ ২,৪৯৯</div>
+                        </div>
+                    </article>
+
+                    <article class="hero__prod-card">
+                        <div class="hero__card-img hc4">🎧</div>
+                        <div class="hero__card-body">
+                            <div class="hero__card-name">হেডফোন</div>
+                            <div class="hero__card-price">৳ ১,৮৯৯</div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ════════════════════════════════════
+         TRUST / FEATURES BAR
+    ════════════════════════════════════ -->
+        <div class="trust-bar" aria-label="আমাদের সুবিধাসমূহ">
+            <div class="trust-bar__grid">
+
+                <div class="trust-item">
+                    <div class="trust-icon ti1" aria-hidden="true">🚚</div>
+                    <div class="trust-text">
+                        <strong>ফ্রি ডেলিভারি</strong>
+                        <span>৫০০ টাকার উপরে অর্ডারে</span>
+                    </div>
+                </div>
+
+                <div class="trust-item">
+                    <div class="trust-icon ti2" aria-hidden="true">🔄</div>
+                    <div class="trust-text">
+                        <strong>সহজ রিটার্ন</strong>
+                        <span>৭ দিনের মধ্যে ফেরত দিন</span>
+                    </div>
+                </div>
+
+                <div class="trust-item">
+                    <div class="trust-icon ti3" aria-hidden="true">🔒</div>
+                    <div class="trust-text">
+                        <strong>নিরাপদ পেমেন্ট</strong>
+                        <span>১০০% সিকিউর ট্রানজেকশন</span>
+                    </div>
+                </div>
+
+                <div class="trust-item">
+                    <div class="trust-icon ti4" aria-hidden="true">🎧</div>
+                    <div class="trust-text">
+                        <strong>২৪/৭ সাপোর্ট</strong>
+                        <span>সবসময় আপনার পাশে</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ════════════════════════════════════
+         CATEGORIES
+    ════════════════════════════════════ -->
+        <section class="categories" id="categories" aria-label="ক্যাটাগরিসমূহ">
+
+            <div class="categories__header">
+                <span class="section-eyebrow" aria-hidden="true">🗂️ ক্যাটাগরি</span>
+                <h2 class="section-title">যা খুঁজছেন তা খুঁজে নিন</h2>
+                <p style="color:var(--gray-400);font-size:0.95rem;margin-top:6px;">সব ধরনের পণ্য এক জায়গায়</p>
+            </div>
+
+            <div class="categories__grid">
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="fashion" aria-label="ফ্যাশন ক্যাটাগরি">
+                    <div class="cat-card__icon ci1" aria-hidden="true">👗</div>
+                    <span class="cat-card__name">ফ্যাশন</span>
+                    <span class="cat-card__count">১,২৪০+ পণ্য</span>
+                </a>
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="electronics"
+                    aria-label="ইলেকট্রনিক্স ক্যাটাগরি">
+                    <div class="cat-card__icon ci2" aria-hidden="true">📱</div>
+                    <span class="cat-card__name">ইলেকট্রনিক্স</span>
+                    <span class="cat-card__count">৮৬০+ পণ্য</span>
+                </a>
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="home" aria-label="হোম ডেকোর ক্যাটাগরি">
+                    <div class="cat-card__icon ci3" aria-hidden="true">🏠</div>
+                    <span class="cat-card__name">হোম ডেকোর</span>
+                    <span class="cat-card__count">৫৪০+ পণ্য</span>
+                </a>
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="beauty" aria-label="বিউটি ক্যাটাগরি">
+                    <div class="cat-card__icon ci4" aria-hidden="true">💄</div>
+                    <span class="cat-card__name">বিউটি</span>
+                    <span class="cat-card__count">৪২০+ পণ্য</span>
+                </a>
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="sports" aria-label="স্পোর্টস ক্যাটাগরি">
+                    <div class="cat-card__icon ci5" aria-hidden="true">⚽</div>
+                    <span class="cat-card__name">স্পোর্টস</span>
+                    <span class="cat-card__count">৩১০+ পণ্য</span>
+                </a>
+
+                <a class="cat-card reveal reveal-stagger" href="#" data-cat="kitchen" aria-label="কিচেন ক্যাটাগরি">
+                    <div class="cat-card__icon ci6" aria-hidden="true">🍳</div>
+                    <span class="cat-card__name">কিচেন</span>
+                    <span class="cat-card__count">২৭০+ পণ্য</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ════════════════════════════════════
+         FLASH SALE / OFFER BANNER
+    ════════════════════════════════════ -->
+        <div class="offer-section" id="offer">
+            <div class="offer-banner reveal">
+
+                <!-- Decorations -->
+                <div class="offer-banner__decoration offer-banner__decoration--circle1" aria-hidden="true"></div>
+                <div class="offer-banner__decoration offer-banner__decoration--circle2" aria-hidden="true"></div>
+                <div class="offer-banner__decoration offer-banner__decoration--grid" aria-hidden="true"></div>
+
+                <!-- Content -->
+                <div class="offer-banner__content">
+                    <span class="offer-banner__eyebrow">⚡ সীমিত সময়ের অফার</span>
+
+                    <h2 class="offer-banner__title">
+                        ফ্ল্যাশ সেল<br>
+                        <span class="highlight">৭০% পর্যন্ত ছাড়!</span>
+                    </h2>
+
+                    <p class="offer-banner__sub">অফারটি শেষ হওয়ার আগেই সুযোগ নিন। স্টক সীমিত!</p>
+
+                    <div class="countdown" aria-label="কাউন্টডাউন টাইমার">
+                        <div class="time-unit">
+                            <span class="time-unit__num" id="hours">08</span>
+                            <span class="time-unit__label">ঘণ্টা</span>
+                        </div>
+                        <span class="countdown-sep" aria-hidden="true">:</span>
+                        <div class="time-unit">
+                            <span class="time-unit__num" id="mins">34</span>
+                            <span class="time-unit__label">মিনিট</span>
+                        </div>
+                        <span class="countdown-sep" aria-hidden="true">:</span>
+                        <div class="time-unit">
+                            <span class="time-unit__num" id="secs">12</span>
+                            <span class="time-unit__label">সেকেন্ড</span>
+                        </div>
+                    </div>
+
+                    <a href="#products" class="btn btn-primary">অফার দেখুন →</a>
+                </div>
+
+                <!-- Visual -->
+                <div class="offer-banner__visual" aria-hidden="true">
+                    <div class="offer-big-emoji">🛍️</div>
+                    <div class="offer-discount-badge">৭০% OFF</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ════════════════════════════════════
+         PRODUCTS
+    ════════════════════════════════════ -->
+        <section class="products" id="products" aria-label="পণ্যসমূহ">
+
+            <div class="products__header">
+                <div>
+                    <span class="section-eyebrow">🔥 জনপ্রিয়</span>
+                    <h2 class="section-title">ট্রেন্ডিং পণ্যসমূহ</h2>
+                </div>
+                <a href="#" class="see-all" aria-label="সব পণ্য দেখুন">সব দেখুন →</a>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="products__tabs" role="tablist" aria-label="পণ্য ফিল্টার">
+                <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">সব পণ্য</button>
+                <button class="tab-btn" data-filter="fashion" role="tab" aria-selected="false">ফ্যাশন</button>
+                <button class="tab-btn" data-filter="electronics" role="tab" aria-selected="false">ইলেকট্রনিক্স</button>
+                <button class="tab-btn" data-filter="home" role="tab" aria-selected="false">হোম ডেকোর</button>
+                <button class="tab-btn" data-filter="beauty" role="tab" aria-selected="false">বিউটি</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products__grid">
+
+                <!-- Product 1 -->
+                <article class="prod-card reveal reveal-stagger" data-category="fashion">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--sale">-৩০%</span>
+                    </div>
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi1" aria-hidden="true">👗</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">ফ্যাশন</div>
+                        <h3 class="prod-card__name">ফ্লোরাল সামার ড্রেস</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★★</span>
+                            <span class="stars-count">(১২৮)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳১,২৯৯</span>
+                                <span class="old">৳১,৮৫০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="prod-card reveal reveal-stagger" data-category="electronics">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--new">নতুন</span>
+                    </div>
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi2" aria-hidden="true">⌚</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">ইলেকট্রনিক্স</div>
+                        <h3 class="prod-card__name">স্মার্টওয়াচ প্রো ২০২৫</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★☆</span>
+                            <span class="stars-count">(৮৯)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳৩,৯৯৯</span>
+                                <span class="old">৳৫,৫০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="prod-card reveal reveal-stagger" data-category="fashion">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--hot">হট</span>
+                    </div>
+                    <button class="prod-card__wishlist" data-liked="true" aria-label="উইশলিস্ট থেকে সরান">❤️</button>
+                    <div class="prod-card__img pi3" aria-hidden="true">👟</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">ফুটওয়্যার</div>
+                        <h3 class="prod-card__name">এয়ার বুস্ট স্নিকার্স</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★★</span>
+                            <span class="stars-count">(২১৪)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳২,৪৯৯</span>
+                                <span class="old">৳৩,২০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="prod-card reveal reveal-stagger" data-category="electronics">
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi4" aria-hidden="true">🎧</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">ইলেকট্রনিক্স</div>
+                        <h3 class="prod-card__name">নয়েজ ক্যান্সেলিং হেডফোন</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★☆</span>
+                            <span class="stars-count">(৬৭)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳১,৮৯৯</span>
+                                <span class="old">৳২,৫০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="prod-card reveal reveal-stagger" data-category="home">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--sale">-৪০%</span>
+                    </div>
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi5" aria-hidden="true">🌿</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">হোম ডেকোর</div>
+                        <h3 class="prod-card__name">ইনডোর প্ল্যান্ট কালেকশন</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★★</span>
+                            <span class="stars-count">(৩৪)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳৬৯৯</span>
+                                <span class="old">৳১,১৫০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="prod-card reveal reveal-stagger" data-category="beauty">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--new">নতুন</span>
+                    </div>
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi6" aria-hidden="true">💄</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">বিউটি</div>
+                        <h3 class="prod-card__name">গ্লো স্কিনকেয়ার কিট</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★★</span>
+                            <span class="stars-count">(১৫৬)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳১,৪৯৯</span>
+                                <span class="old">৳২,০০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="prod-card reveal reveal-stagger" data-category="fashion">
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi7" aria-hidden="true">🎒</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">ব্যাগ</div>
+                        <h3 class="prod-card__name">ট্রাভেল ব্যাকপ্যাক ৩০L</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★☆</span>
+                            <span class="stars-count">(৪৩)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳২,২৯৯</span>
+                                <span class="old">৳৩,১০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="prod-card reveal reveal-stagger" data-category="fashion">
+                    <div class="prod-card__badges">
+                        <span class="prod-badge prod-badge--hot">হট</span>
+                    </div>
+                    <button class="prod-card__wishlist" aria-label="উইশলিস্টে যোগ করুন">🤍</button>
+                    <div class="prod-card__img pi8" aria-hidden="true">🕶️</div>
+                    <div class="prod-card__body">
+                        <div class="prod-card__cat">অ্যাকসেসরিজ</div>
+                        <h3 class="prod-card__name">পোলারাইজড সানগ্লাস</h3>
+                        <div class="prod-card__stars">
+                            <span class="stars-emoji">★★★★★</span>
+                            <span class="stars-count">(৯৮)</span>
+                        </div>
+                        <div class="prod-card__footer">
+                            <div class="prod-card__price">
+                                <span class="current">৳৮৪৯</span>
+                                <span class="old">৳১,২০০</span>
+                            </div>
+                            <button class="add-to-cart" aria-label="কার্টে যোগ করুন">+</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════
+         BRANDS TICKER
+    ════════════════════════════════════ -->
+        <div class="brands-ticker" aria-label="আমাদের ব্র্যান্ড পার্টনারস" role="marquee">
+            <span class="brands-ticker__label" aria-hidden="true">পার্টনার ব্র্যান্ড</span>
+            <div class="brands-ticker__track" aria-hidden="true">
+                <span class="brand-item">SAMSUNG</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">NIKE</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">APPLE</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">ADIDAS</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">SONY</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">ZARA</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">XIAOMI</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">H&amp;M</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">REEBOK</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">PUMA</span>
+                <span class="brand-dot">●</span>
+                <!-- Duplicate for seamless loop -->
+                <span class="brand-item">SAMSUNG</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">NIKE</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">APPLE</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">ADIDAS</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">SONY</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">ZARA</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">XIAOMI</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">H&amp;M</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">REEBOK</span>
+                <span class="brand-dot">●</span>
+                <span class="brand-item">PUMA</span>
+                <span class="brand-dot">●</span>
+            </div>
+        </div>
+
+        <!-- ════════════════════════════════════
+         TESTIMONIALS
+    ════════════════════════════════════ -->
+        <section class="testimonials" id="reviews" aria-label="গ্রাহকদের মতামত">
+
+            <div class="testimonials__header">
+                <span class="section-eyebrow">⭐ রিভিউ</span>
+                <h2 class="section-title">গ্রাহকরা যা বলছেন</h2>
+                <p style="color:var(--gray-400);font-size:0.95rem;margin-top:6px;">আমাদের ৫০,০০০+ সন্তুষ্ট গ্রাহক</p>
+            </div>
+
+            <div class="testimonials__grid">
+
+                <article class="test-card reveal reveal-stagger">
+                    <span class="test-card__quote-icon" aria-hidden="true">"</span>
+                    <div class="test-card__stars" aria-label="৫ স্টার রেটিং">★★★★★</div>
+                    <p class="test-card__text">BazaarBD থেকে কেনাকাটা করা এখন আমার নিয়মিত অভ্যাস! প্রোডাক্ট কোয়ালিটি
+                        আর দাম দুটোই একদম পারফেক্ট।</p>
+                    <div class="test-card__user">
+                        <div class="test-card__avatar ta1" aria-hidden="true">👩</div>
+                        <div>
+                            <div class="test-card__name">রাহেলা বেগম</div>
+                            <div class="test-card__loc">📍 ঢাকা</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="test-card reveal reveal-stagger">
+                    <span class="test-card__quote-icon" aria-hidden="true">"</span>
+                    <div class="test-card__stars" aria-label="৫ স্টার রেটিং">★★★★★</div>
+                    <p class="test-card__text">মাত্র ২৪ ঘণ্টায় ডেলিভারি পেয়েছি! প্যাকেজিং দারুণ ছিল এবং পণ্যটি হুবহু
+                        ছবির মতো। বার বার কিনব!</p>
+                    <div class="test-card__user">
+                        <div class="test-card__avatar ta2" aria-hidden="true">👨</div>
+                        <div>
+                            <div class="test-card__name">আরিফ হোসেন</div>
+                            <div class="test-card__loc">📍 চট্টগ্রাম</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="test-card reveal reveal-stagger">
+                    <span class="test-card__quote-icon" aria-hidden="true">"</span>
+                    <div class="test-card__stars" aria-label="৫ স্টার রেটিং">★★★★★</div>
+                    <p class="test-card__text">কাস্টমার সার্ভিস অসাধারণ। সমস্যা হওয়ার সাথে সাথেই সমাধান করে দিয়েছে।
+                        সেরা শপিং অভিজ্ঞতা!</p>
+                    <div class="test-card__user">
+                        <div class="test-card__avatar ta3" aria-hidden="true">👩</div>
+                        <div>
+                            <div class="test-card__name">সুমাইয়া আক্তার</div>
+                            <div class="test-card__loc">📍 সিলেট</div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════
+         NEWSLETTER
+    ════════════════════════════════════ -->
+        <div class="newsletter" id="newsletter">
+            <div class="newsletter__inner">
+
+                <!-- Decorations -->
+                <div class="newsletter__deco newsletter__deco--1" aria-hidden="true"></div>
+                <div class="newsletter__deco newsletter__deco--2" aria-hidden="true"></div>
+                <div class="newsletter__deco newsletter__deco--icon" aria-hidden="true">✉️</div>
+
+                <div class="newsletter__content">
+                    <span class="newsletter__eyebrow">📬 নিউজলেটার</span>
+                    <h2>এক্সক্লুসিভ অফার পেতে<br>সাবস্ক্রাইব করুন</h2>
+                    <p>প্রথমবার সাবস্ক্রাইব করলেই পাবেন <strong>৫০০ টাকার ভাউচার!</strong></p>
+
+                    <div class="nl-form" role="form" aria-label="নিউজলেটার সাবস্ক্রিপশন">
+                        <label for="nl-email" class="sr-only">ইমেইল ঠিকানা</label>
+                        <input type="email" id="nl-email" placeholder="আপনার ইমেইল লিখুন..." autocomplete="email"
+                            aria-required="true" />
+                        <button type="button" aria-label="সাবস্ক্রাইব করুন">সাবস্ক্রাইব করুন</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════ -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="footer__grid">
+
+            <!-- Brand -->
+            <div class="footer__brand">
+                <a href="#" class="logo" aria-label="BazaarBD হোম">
+                    Bazaar<span class="logo__accent">BD</span>
+                </a>
+                <p>বাংলাদেশের সেরা অনলাইন শপিং প্ল্যাটফর্ম। হাজারো পণ্য, সেরা দাম ও দ্রুত ডেলিভারি — সবকিছু এক জায়গায়।
+                </p>
+                <div class="footer__socials" aria-label="সোশ্যাল মিডিয়া">
+                    <button class="social-btn" aria-label="Facebook">f</button>
+                    <button class="social-btn" aria-label="LinkedIn">in</button>
+                    <button class="social-btn" aria-label="YouTube">yt</button>
+                    <button class="social-btn" aria-label="Instagram">ig</button>
+                </div>
+            </div>
+
+            <!-- Shop links -->
+            <div class="footer__col">
+                <h4>শপ করুন</h4>
+                <ul>
+                    <li><a href="#">ফ্যাশন</a></li>
+                    <li><a href="#">ইলেকট্রনিক্স</a></li>
+                    <li><a href="#">হোম ডেকোর</a></li>
+                    <li><a href="#">বিউটি</a></li>
+                    <li><a href="#">স্পোর্টস</a></li>
+                </ul>
+            </div>
+
+            <!-- Help links -->
+            <div class="footer__col">
+                <h4>সাহায্য</h4>
+                <ul>
+                    <li><a href="#">আমাদের সম্পর্কে</a></li>
+                    <li><a href="#">রিটার্ন পলিসি</a></li>
+                    <li><a href="#">শিপিং তথ্য</a></li>
+                    <li><a href="#">প্রাইভেসি পলিসি</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer__col">
+                <h4>যোগাযোগ</h4>
+                <ul>
+                    <li><a href="tel:01700000000">📞 01700-000000</a></li>
+                    <li><a href="mailto:hello@bazaarbd.com">✉️ hello@bazaarbd.com</a></li>
+                    <li><a href="#">📍 ঢাকা, বাংলাদেশ</a></li>
+                    <li><a href="#">⏰ সকাল ৯টা – রাত ১০টা</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="footer__bottom">
+            <p class="footer__copyright">© ২০২৫ BazaarBD. সর্বস্বত্ব সংরক্ষিত।</p>
+            <div class="footer__payments" aria-label="পেমেন্ট পদ্ধতি">
+                <span class="pay-chip" title="bKash">bKash</span>
+                <span class="pay-chip" title="Nagad">Nagad</span>
+                <span class="pay-chip" title="Visa">VISA</span>
+                <span class="pay-chip" title="MasterCard">MC</span>
+                <span class="pay-chip" title="Cash on Delivery">COD</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ────────────────────────
+       BACK TO TOP
+  ──────────────────────────── -->
+    <button class="back-to-top" id="back-to-top" aria-label="পেজের উপরে যান">↑</button>
+
+    <!-- ────────────────────────
+       ACCESSIBILITY: Screen reader only
+  ──────────────────────────── -->
+    <style>
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
